@@ -1,0 +1,51 @@
+/*
+Theme Name: Twenty Twenty-Five Child
+Template: twentytwentyfive
+Version: 1.0
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+
+body {
+  background: pink !important;
+  font-family: 'Bungee', sans-serif !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.wp-block-site-title,
+.wp-block-post-title,
+.wp-block-query-title,
+.wp-block-navigation a,
+.wp-block-page-list a,
+p,
+li,
+span,
+a,
+button {
+  font-family: 'Bungee', sans-serif !important;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: 0.5px;
+}
+
+.wp-site-blocks {
+  padding-top: 20px;
+}
+
+
+.wp-block-button__link {
+  border-radius: 999px;
+  padding: 14px 24px;
+}
+
+img {
+  border-radius: 20px;
+}
